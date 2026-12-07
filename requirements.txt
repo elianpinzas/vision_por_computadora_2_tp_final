@@ -1,11 +1,13 @@
-# Dependencias del proyecto.
-# PENDIENTE: fijar las versiones exactas (pip freeze en Colab) cuando el código esté estable.
-ultralytics
-roboflow
-kaggle
-opencv-python
-numpy
-pandas
-matplotlib
-pyyaml
-pillow
+# Dependencias del proyecto, con las versiones usadas en Google Colab (Python 3.13, GPU Tesla T4, diciembre 2026).
+# Cada notebook las instala con: pip install -q -r requirements.txt
+ultralytics==8.4.230
+roboflow==1.7.5
+kaggle==2.0.2
+opencv-python==5.1.0.95
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+pyyaml==6.0.4
+pillow==13.0.0
+# torch y torchvision ya vienen instalados en Colab con soporte de GPU; no se reinstalan para no romper CUDA.
+# Versiones con las que se corrió: torch==2.14.1+cu130, torchvision==0.29.1
