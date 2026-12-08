@@ -42,7 +42,8 @@ Los datasets no se suben al repo: los notebooks los descargan en cada sesión de
 │   ├── division/              # figuras de la división
 │   ├── yolov8_*, rtdetr_*     # resultados de cada entrenamiento
 │   └── evaluacion_*           # tablas y figuras de la evaluación (04)
-└── paper/               # informe en formato IEEE (fuentes LaTeX y PDF)
+├── paper/               # informe en formato IEEE (fuentes LaTeX y PDF)
+└── presentacion/        # diapositivas de la presentación final (PDF)
 ```
 
 ## Cómo correrlo
@@ -68,6 +69,11 @@ Cada notebook se abre directamente en Google Colab (con GPU T4):
 **Secrets de Colab** (ícono de llave): `ROBOFLOW_API_KEY`, la de cada uno (se crea gratis en roboflow.com → Settings → API; el proyecto `brad-dwyer/wildfire-smoke` es público) y, para D-Fire, `KAGGLE_USERNAME` y `KAGGLE_KEY` (kaggle.com → Settings → API).
 
 **Versiones:** `requirements.txt` fija las versiones usadas en Colab (Python 3.13, GPU Tesla T4). La evaluación final (04) se corrió con Ultralytics 8.4.230; los entrenamientos, con 8.4.220. `torch` y `torchvision` ya vienen instalados en Colab con soporte de GPU y no se reinstalan.
+
+## Informe y presentación
+
+- Informe (formato IEEE): [`paper/Trabajo_práctico_final_VpC_2.pdf`](paper/Trabajo_pr%C3%A1ctico_final_VpC_2.pdf)
+- Presentación final: [`presentacion/Presentación final VpC2.pdf`](presentacion/Presentaci%C3%B3n%20final%20VpC2.pdf)
 
 ## Pesos entrenados
 
